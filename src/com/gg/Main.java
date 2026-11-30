@@ -10,9 +10,6 @@ import java.util.Arrays;
 
 public class Main {
     public static void main(String[] args) {
-        // exc 5 - zad 1
-        int num5_1 = 5;
-        System.out.printf("%d! = %d%n", num5_1, silnia(num5_1));
         // exc 5 - zad 2
         String s5_2 = "łaPAł";
         System.out.printf("Słowo: %s " + (palindrom(s5_2) ? "" : "nie ") + "jest palindromem.%n", s5_2);
@@ -133,12 +130,5 @@ public class Main {
             sb.append(input.charAt(i));
         }
         return (input.equalsIgnoreCase(sb.toString()));
-    }
-    static long silnia(int i) {
-        long result = 1;
-        for (int j = 2; j <= i; j++) {
-            result *= j;
-        }
-        return result;
     }
 }

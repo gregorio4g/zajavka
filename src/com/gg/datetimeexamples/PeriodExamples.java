@@ -59,5 +59,14 @@ public class PeriodExamples {
         System.out.println("period2 = " + period2);
         System.out.println("period2.withDays(-2) = " + period2.withDays(-2));
         System.out.println("period2.withDays(2) = " + period2.withDays(2));
+
+        System.out.println();
+        System.out.println("Po op");
+        LocalDateTime op = LocalDateTime.of(2026, 7, 30, 0, 0);
+        LocalDateTime now = LocalDateTime.now();
+        System.out.println("op = " + op);
+        System.out.println("now = " + now);
+        System.out.println("Duration.between(op, now) = " + Duration.between(op, now));
+        System.out.println("Period.between(op, now) = " + Period.between(op.toLocalDate(), now.toLocalDate()));
     }
 }
