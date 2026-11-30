@@ -7,5 +7,6 @@ public class test05_07 {
         a = a + 3;
         a = a + true;
         System.out.println(a.length());
+        System.out.println("a = " + a);
     }
 }

@@ -56,7 +56,7 @@ public class Zad04 {
         Month month;
         try {
             month = Month.of(arg04);
-            System.out.printf("Miesiąc %s ma %d dni.\n",month.getDisplayName(TextStyle.FULL_STANDALONE, Locale.of("pl")), howManyDaysInMonth(arg04, year));
+            System.out.printf("Miesiąc %s w roku %d ma %d dni.\n",month.getDisplayName(TextStyle.FULL_STANDALONE, Locale.of("pl")), year, howManyDaysInMonth(arg04, year));
         } catch (DateTimeException e) {
             month = Month.of(1);
             System.out.printf("Nie ma takiego miesiąca: %d. Zmieniam na styczeń.\n", arg04);

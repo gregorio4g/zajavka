@@ -14,7 +14,7 @@ public class DurationExamples {
 
         System.out.println("Duration.ofNanos(1).ofHours(2).ofMinutes(3) = " + Duration.ofNanos(1).ofHours(2).ofMinutes(3));
 
-        System.out.println("Duration.of(1, ChronoUnit.DAYS) = " + Duration.of(100, ChronoUnit.DAYS));
+        System.out.println("Duration.of(100, ChronoUnit.DAYS) = " + Duration.of(100, ChronoUnit.DAYS));
         System.out.println("Duration.of(1, ChronoUnit.HOURS) = " + Duration.of(1, ChronoUnit.HOURS));
         System.out.println("Duration.of(1, ChronoUnit.MINUTES) = " + Duration.of(1, ChronoUnit.MINUTES));
         System.out.println("Duration.of(1, ChronoUnit.SECONDS) = " + Duration.of(1, ChronoUnit.SECONDS));

@@ -10,10 +10,6 @@ import java.util.Arrays;
 
 public class Main {
     public static void main(String[] args) {
-        // exc 4 - zad 4
-        System.out.printf("Marzec ma %d dni.\n", howManyDaysInMonth(3));
-        // exc 4 - zad 5
-        System.out.printf("Od początku roku do końca marca jest %d dni.\n", howManyDaysInYear(3));
         // exc 5 - zad 1
         int num5_1 = 5;
         System.out.printf("%d! = %d%n", num5_1, silnia(num5_1));
@@ -144,38 +140,5 @@ public class Main {
             result *= j;
         }
         return result;
-    }
-
-    static int howManyDaysInMonth(int m) {
-        return switch (m) {
-            case 1, 3, 5, 7, 8, 10, 12 -> 31;
-            case 2 -> 28;
-            case 4, 6, 9, 11 -> 30;
-            default -> {
-                System.out.printf("Nie ma takiego miesiąca: %d!\n", m);
-                yield -1;
-            }
-        };
-    }
-
-    static int howManyDaysInYear(int m) {
-        int days = 0;
-        switch(m) {
-            case 12: days += howManyDaysInMonth(12);
-            case 11: days += howManyDaysInMonth(11);
-            case 10: days += howManyDaysInMonth(10);
-            case 9: days += howManyDaysInMonth(9);
-            case 8: days += howManyDaysInMonth(8);
-            case 7: days += howManyDaysInMonth(7);
-            case 6: days += howManyDaysInMonth(6);
-            case 5: days += howManyDaysInMonth(5);
-            case 4: days += howManyDaysInMonth(4);
-            case 3: days += howManyDaysInMonth(3);
-            case 2: days += howManyDaysInMonth(2);
-            case 1: days += howManyDaysInMonth(1);
-            break;
-            default: days += howManyDaysInMonth(m);
-        }
-        return days;
     }
 }
