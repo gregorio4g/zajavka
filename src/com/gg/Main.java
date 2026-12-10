@@ -9,12 +9,7 @@ import java.time.Month;
 import java.util.Arrays;
 
 public class Main {
-    public static void main(String[] args) {
-        // exc 5 - zad 2
-        String s5_2 = "łaPAł";
-        System.out.printf("Słowo: %s " + (palindrom(s5_2) ? "" : "nie ") + "jest palindromem.%n", s5_2);
-        // exc 5 - zad 3
-        christmasTree(7);
+    static void main() {
         // exc 5 - zad 4
         String[] colours = {"red", "grn", "blu", "blk", "yel", "brn"};
         for (int i = 0; i < 100; i++) {
@@ -53,7 +48,7 @@ public class Main {
         System.out.println(GLOBAL_CONSTANT);
 //        Global.GLOBAL_CONSTANT = "19";
 
-        LocalDate date = LocalDate.of(2020, Month.DECEMBER, 33);
+        LocalDate date = LocalDate.of(2020, Month.DECEMBER, 31);
         System.out.println(date);
 
 
@@ -111,24 +106,4 @@ public class Main {
         return output.toString();
     }
 
-    static void christmasTree(int num) {
-        int start = (num % 2 == 0 ? 2 : 1);
-        for (int i = start; i <= num; i += 2) {
-            for (int j = 0; j < (num-i)/2; j++) {
-                System.out.print(" ");
-            }
-            for (int j = 0; j < i; j++) {
-                System.out.print("#");
-            }
-            System.out.println();
-        }
-    }
-
-    static boolean palindrom(String input) {
-        StringBuilder sb = new StringBuilder();
-        for (int i = input.length()-1; i >= 0 ; i--) {
-            sb.append(input.charAt(i));
-        }
-        return (input.equalsIgnoreCase(sb.toString()));
-    }
 }
