@@ -59,8 +59,6 @@ public class Zad05 {
         }
     }
 
-    static
-
     static long silnia(int i) {
         long result = 1;
         for (int j = 2; j <= i; j++) {
