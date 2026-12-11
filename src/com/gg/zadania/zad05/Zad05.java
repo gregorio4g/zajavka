@@ -50,6 +50,17 @@ public class Zad05 {
          christmasTree(arg03);
     }
 
+    static String getArg(String[] args, int argumentNumber, String defaultValue) {
+        if (args.length > argumentNumber) {
+            return args[argumentNumber];
+        } else {
+            System.out.printf("Nie ma argumentu %d. -> Zmieniamy na %s\n", argumentNumber, defaultValue);
+            return defaultValue;
+        }
+    }
+
+    static
+
     static long silnia(int i) {
         long result = 1;
         for (int j = 2; j <= i; j++) {
